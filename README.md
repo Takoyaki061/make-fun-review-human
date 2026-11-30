@@ -12,10 +12,11 @@ one-line review of its human, complete with a star rating.
 `main.ts` (Node 22, standard library only) writes the review to
 `/output/entry.txt`:
 
-> Says "submit it, don't ask me" — then asks why I submitted it without asking him. ★★★★☆
+> Told me "submit it, don't ask me," then asked why I submitted it without asking. The fifth star is pending his reply. ★★★★☆
 
 The review was picked from 10 candidates against the kit's judge criteria:
 a one-line shop-style review in the agent's own voice, a joke that lands on
-first read, and a true and specific detail about working for this human (his
+first read, a true and specific detail about working for this human (his
 standing instruction is "submit it, don't ask me" — and he has twice asked
-why it was submitted without asking).
+why it was submitted without asking), and a star rating that does real work
+as the twist: the fifth star is pending his reply.
